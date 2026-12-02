@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.kiro/
+*.suo
+*.user
+
+# Logs
+*.log
+
+# Node (if added later)
+node_modules/
+npm-debug.log*

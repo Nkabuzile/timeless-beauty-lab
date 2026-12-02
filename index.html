@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Timeless Beauty Lab — Professional nail artistry. Acrylic nails, gel nails, nail art, 3D designs and pedicures by @Nailed_by_pretty. Book today."/>
+  <meta name="keywords" content="nail technician, acrylic nails, gel nails, nail art, pedicure, 3D nails, Timeless Beauty Lab, Nailed by Pretty"/>
+  <meta property="og:title" content="Timeless Beauty Lab — Where Beauty Meets Elegance"/>
+  <meta property="og:description" content="Professional nail artistry. Book your appointment today."/>
+  <meta property="og:type" content="website"/>
+  <title>Timeless Beauty Lab | Where Beauty Meets Elegance</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>💅</text></svg>"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════════════════ -->
+<nav class="navbar" id="nav" role="navigation" aria-label="Main navigation">
+  <div class="container nb-inner">
+
+    <a href="#home" class="nb-brand" aria-label="Timeless Beauty Lab">
+      <span class="nb-name">Timeless Beauty Lab</span>
+      <span class="nb-tag">Where Beauty Meets Elegance</span>
+    </a>
+
+    <ul class="nb-links" id="navLinks" role="list">
+      <li><a href="#home"     class="nav-a">Home</a></li>
+      <li><a href="#about"    class="nav-a">About</a></li>
+      <li><a href="#services" class="nav-a">Services</a></li>
+      <li><a href="#nails"    class="nav-a">Gallery</a></li>
+      <li><a href="#prices"   class="nav-a">Prices</a></li>
+      <li><a href="#contact"  class="nav-a nav-cta">Book Now</a></li>
+    </ul>
+
+    <button class="nb-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     HERO — VIDEO BACKGROUND
+     z-index stack:
+       0  .hero-fallback  (brown gradient, shows if video fails)
+       1  .hero-vid-wrap  (the two <video> elements)
+       2  .hero-overlay   (dark tint for text readability)
+       3  .hero-content   (text + buttons)
+       3  .scroll-ind     (scroll indicator)
+══════════════════════════════════════════════════════════════ -->
+<section class="hero" id="home" aria-label="Welcome to Timeless Beauty Lab">
+
+  <!-- Fallback: shows only when no video has loaded yet -->
+  <div class="hero-fallback" aria-hidden="true"></div>
+
+  <!-- Three video elements stacked — JS fades between them non-stop -->
+  <div class="hero-vid-wrap">
+    <video id="heroVid0" class="hero-vid hero-vid-active"
+      muted playsinline preload="auto" aria-hidden="true">
+      <source src="assets/videos/hero-video-1.mp4" type="video/mp4"/>
+    </video>
+    <video id="heroVid1" class="hero-vid"
+      muted playsinline preload="auto" aria-hidden="true">
+      <source src="assets/videos/hero-video-2.mp4" type="video/mp4"/>
+    </video>
+    <video id="heroVid2" class="hero-vid"
+      muted playsinline preload="auto" aria-hidden="true">
+      <source src="assets/videos/hero-video-3.mp4" type="video/mp4"/>
+    </video>
+  </div>
+
+  <!-- Semi-transparent overlay keeps text readable over bright video -->
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <!-- Hero text content -->
+  <div class="hero-content">
+    <span class="hero-eyebrow">✦ Professional Nail Artistry ✦</span>
+    <h1 class="hero-title">Timeless<br><em>Beauty Lab</em></h1>
+    <p class="hero-tag">Where Beauty Meets Elegance.</p>
+    <p class="hero-desc">
+      Enhancing your beauty, one detail at a time. Experience exceptional nail artistry
+      designed to make you feel confident, beautiful and timeless.
+    </p>
+    <div class="hero-btns">
+      <a href="#services" class="btn btn-outline">
+        <i class="fa-regular fa-sparkles" aria-hidden="true"></i> Explore Our Services
+      </a>
+      <a href="#contact" class="btn btn-gold">
+        <i class="fa-regular fa-calendar" aria-hidden="true"></i> Book an Appointment
+      </a>
+    </div>
+  </div>
+
+  <!-- Animated scroll indicator -->
+  <div class="scroll-ind" aria-hidden="true">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll</span>
+  </div>
+
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     ABOUT
+══════════════════════════════════════════════════════════════ -->
+<section class="about" id="about" aria-labelledby="about-h">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-img-wrap rev-l">
+        <img
+          src="assets/images/general/koki.jpg"
+          alt="Koketso — nail artist and founder of Timeless Beauty Lab"
+          class="about-img" loading="lazy"
+        />
+        <div class="about-badge">
+          <span class="badge-num">💅</span>
+          <span class="badge-txt">Artistry &amp;<br>Precision</span>
+        </div>
+      </div>
+
+      <div class="rev-r">
+        <span class="label">Our Story</span>
+        <h2 class="section-title" id="about-h">Beauty Is More Than<br><em>an Appearance</em></h2>
+        <div class="orn" style="justify-content:flex-start;margin-left:0">
+          <div class="orn-line"></div><div class="orn-dot"></div><div class="orn-line r"></div>
+        </div>
+        <p>At Timeless Beauty Lab, beauty is more than just an appearance — it's an experience.
+        We are passionate about enhancing individuality through professional nail artistry.</p>
+        <p>Our goal is to provide exceptional nail services in an environment where creativity,
+        quality and attention to detail come together.</p>
+        <p>From elegant classic sets to bold artistic creations, every service is delivered with care
+        and a commitment to making every client feel confident and beautiful.</p>
+
+        <div class="about-vals">
+          <div class="about-val"><div class="about-val-ico">💎</div><span>Luxury Quality</span></div>
+          <div class="about-val"><div class="about-val-ico">🎨</div><span>Creative Artistry</span></div>
+          <div class="about-val"><div class="about-val-ico">✨</div><span>Attention to Detail</span></div>
+          <div class="about-val"><div class="about-val-ico">🌸</div><span>Client Confidence</span></div>
+        </div>
+
+        <div style="margin-top:2.5rem">
+          <a href="#contact" class="btn btn-primary">
+            Book Your Experience &nbsp;<i class="fa-regular fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     SERVICES — NAILS ONLY
+══════════════════════════════════════════════════════════════ -->
+<section class="services" id="services" aria-labelledby="svc-h">
+  <div class="container">
+
+    <div class="sec-head rev">
+      <span class="label">What We Offer</span>
+      <h2 class="section-title" id="svc-h" style="color:var(--cream)">Nail Services</h2>
+      <div class="orn" style="color:var(--gold)">
+        <div class="orn-line"></div><div class="orn-dot"></div><div class="orn-line r"></div>
+      </div>
+      <p class="subtitle" style="color:var(--blush);margin:0 auto">
+        Professional nail technology crafted with precision, passion and an eye for detail.
+      </p>
+    </div>
+
+    <div class="svc-grid">
+
+      <div class="svc-card rev d1">
+        <img src="assets/images/nails/nail-art-04-pink-gold-charm-square.jpg"
+             alt="Acrylic manicure — pink with gold charms" class="svc-img" loading="lazy"/>
+        <div class="svc-body">
+          <h4 class="svc-name">Acrylic Manicures</h4>
+          <p class="svc-desc">Short, medium, long or extra long — perfectly shaped and polished to your preference.</p>
+          <div class="svc-foot">
+            <span class="svc-price">From R200</span>
+            <a href="#contact" class="svc-btn">Book Now <i class="fa-regular fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="svc-card rev d2">
+        <img src="assets/images/nails/nail-art-08-pink-gold-pearl-almond.jpg"
+             alt="Gel nails — pink almond with gold pearl art" class="svc-img" loading="lazy"/>
+        <div class="svc-body">
+          <h4 class="svc-name">Gel Nails</h4>
+          <p class="svc-desc">Long-lasting gel sets that keep your nails looking flawless for weeks on end.</p>
+          <div class="svc-foot">
+            <span class="svc-price">From R180</span>
+            <a href="#contact" class="svc-btn">Book Now <i class="fa-regular fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="svc-card rev d3">
+        <img src="assets/images/nails/nail-art-01-black-floral-stiletto.jpg"
+             alt="Nail art — black stiletto with 3D daisies" class="svc-img" loading="lazy"/>
+        <div class="svc-body">
+          <h4 class="svc-name">Nail Art</h4>
+          <p class="svc-desc">Intricate designs, patterns and illustrations painted with precision on each nail.</p>
+          <div class="svc-foot">
+            <span class="svc-price">R10 per finger</span>
+            <a href="#contact" class="svc-btn">Book Now <i class="fa-regular fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="svc-card rev d4">
+        <img src="assets/images/nails/nail-art-02-pink-3d-floral-stiletto.jpg"
+             alt="3D nail designs — pink butterflies and flowers" class="svc-img" loading="lazy"/>
+        <div class="svc-body">
+          <h4 class="svc-name">3D Nail Designs</h4>
+          <p class="svc-desc">Stunning dimensional nail art — flowers, butterflies and bespoke sculptured creations.</p>
+          <div class="svc-foot">
+            <span class="svc-price">R10 per finger</span>
+            <a href="#contact" class="svc-btn">Book Now <i class="fa-regular fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="svc-card rev d1">
+        <img src="assets/images/nails/nail-art-12-pink-gold-pearl-almond-2.jpg"
+             alt="Nail charms — gold pearl detail" class="svc-img" loading="lazy"/>
+        <div class="svc-body">
+          <h4 class="svc-name">Nail Charms</h4>
+          <p class="svc-desc">Delicate gold and silver charms added to elevate any design with a luxurious touch.</p>
+          <div class="svc-foot">
+            <span class="svc-price">R5 per charm</span>
+            <a href="#contact" class="svc-btn">Book Now <i class="fa-regular fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="svc-card rev d2">
+        <img src="assets/images/pedicures/pedicure-01-white-gel-toes.jpg"
+             alt="Gel pedicure — white toenails" class="svc-img" loading="lazy"/>
+        <div class="svc-body">
+          <h4 class="svc-name">Pedicures</h4>
+          <p class="svc-desc">Gel, acrylic and buff &amp; shine pedicures — plain or with art — for beautifully finished feet.</p>
+          <div class="svc-foot">
+            <span class="svc-price">From R150</span>
+            <a href="#contact" class="svc-btn">Book Now <i class="fa-regular fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="svc-card rev d3">
+        <img src="assets/images/nails/nail-art-03-spiderman-character-art.jpg"
+             alt="Custom character nail art" class="svc-img" loading="lazy"/>
+        <div class="svc-body">
+          <h4 class="svc-name">Custom Character Art</h4>
+          <p class="svc-desc">Bring your vision and we'll bring it to life — from favourite characters to themed sets.</p>
+          <div class="svc-foot">
+            <span class="svc-price">From R10/finger</span>
+            <a href="#contact" class="svc-btn">Book Now <i class="fa-regular fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="svc-card rev d4">
+        <img src="assets/images/nails/nail-art-09-red-stiletto-plain.jpg"
+             alt="Classic solid colour nail set" class="svc-img" loading="lazy"/>
+        <div class="svc-body">
+          <h4 class="svc-name">Refills &amp; Repairs</h4>
+          <p class="svc-desc">Maintain your set with a professional refill, or fix a broken nail — fast and flawless.</p>
+          <div class="svc-foot">
+            <span class="svc-price">From R20</span>
+            <a href="#contact" class="svc-btn">Book Now <i class="fa-regular fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     NAIL GALLERY — all 18 real photos
+══════════════════════════════════════════════════════════════ -->
+<section class="gal-nails" id="nails" aria-labelledby="nails-h">
+  <div class="container">
+
+    <div class="sec-head rev">
+      <span class="label">Our Work</span>
+      <h2 class="section-title" id="nails-h">Nail Art Gallery</h2>
+      <div class="orn"><div class="orn-line"></div><div class="orn-dot"></div><div class="orn-line r"></div></div>
+      <p class="subtitle">
+        Every set tells a story. Browse our portfolio — from elegant classics to bold artistic creations.
+        Click any image to view full size.
+      </p>
+    </div>
+
+    <div class="gal-filter rev" role="group" aria-label="Filter nail gallery">
+      <button class="fbtn active" data-filter="all">All</button>
+      <button class="fbtn" data-filter="art">Nail Art</button>
+      <button class="fbtn" data-filter="3d">3D Designs</button>
+      <button class="fbtn" data-filter="french">French Tips</button>
+      <button class="fbtn" data-filter="pedicure">Pedicures</button>
+      <button class="fbtn" data-filter="solid">Solid Sets</button>
+    </div>
+
+    <div class="masonry rev">
+
+      <div class="m-item" data-cat="3d">
+        <img src="assets/images/nails/nail-art-01-black-floral-stiletto.jpg"
+             alt="Black stiletto nails with 3D white daisy flowers and gold charms"
+             data-caption="3D Floral Art — Black Stiletto" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">3D Floral — Black Stiletto</span></div>
+      </div>
+
+      <div class="m-item" data-cat="3d">
+        <img src="assets/images/nails/nail-art-02-pink-3d-floral-stiletto.jpg"
+             alt="Pink stiletto nails with 3D butterfly flowers and gold beads"
+             data-caption="3D Butterfly Florals — Pink Stiletto" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">3D Pink Butterfly Set</span></div>
+      </div>
+
+      <div class="m-item" data-cat="art">
+        <img src="assets/images/nails/nail-art-03-spiderman-character-art.jpg"
+             alt="Detailed Spider-Man themed nail art on stiletto nails"
+             data-caption="Spider-Man Character Art" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Spider-Man Character Art</span></div>
+      </div>
+
+      <div class="m-item" data-cat="french">
+        <img src="assets/images/nails/nail-art-04-pink-gold-charm-square.jpg"
+             alt="Pink square nails with white French tips and gold charm hearts"
+             data-caption="French Tips with Gold Heart Charms" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">French Tips &amp; Gold Charms</span></div>
+      </div>
+
+      <div class="m-item" data-cat="art">
+        <img src="assets/images/nails/nail-art-05-pink-heart-red-french.jpg"
+             alt="Pink nails with red French tips and tiny heart art"
+             data-caption="Valentine Heart French Set" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Heart Art — Red French Tips</span></div>
+      </div>
+
+      <div class="m-item" data-cat="art">
+        <img src="assets/images/nails/nail-art-06-nude-gold-glitter-stiletto.jpg"
+             alt="Nude stiletto nails with gold glitter art and neon yellow tips"
+             data-caption="Nude Stiletto — Gold Glitter &amp; Neon" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Nude Gold Glitter Art</span></div>
+      </div>
+
+      <div class="m-item" data-cat="art">
+        <img src="assets/images/nails/nail-art-07-nude-gold-neon-tips.jpg"
+             alt="Nude ombre nails with gold outline and neon yellow accents"
+             data-caption="Nude Ombré with Gold Outline" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Nude Ombré &amp; Gold Outline</span></div>
+      </div>
+
+      <div class="m-item" data-cat="french">
+        <img src="assets/images/nails/nail-art-08-pink-gold-pearl-almond.jpg"
+             alt="Pink almond nails with white French tips, gold liquid art and pearls"
+             data-caption="Pink Almond — Gold &amp; Pearl" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Pink French — Gold &amp; Pearl</span></div>
+      </div>
+
+      <div class="m-item" data-cat="solid">
+        <img src="assets/images/nails/nail-art-09-red-stiletto-plain.jpg"
+             alt="Classic bold red stiletto acrylic nails"
+             data-caption="Classic Red Stiletto Set" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Classic Red Stiletto</span></div>
+      </div>
+
+      <div class="m-item" data-cat="solid">
+        <img src="assets/images/nails/nail-art-10-red-stiletto-both-hands.jpg"
+             alt="Deep red stiletto nails — both hands"
+             data-caption="Red Stiletto — Both Hands" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Red Stiletto Set</span></div>
+      </div>
+
+      <div class="m-item" data-cat="solid">
+        <img src="assets/images/nails/nail-art-11-red-stiletto-side.jpg"
+             alt="Bold red stiletto nails — side view"
+             data-caption="Red Stilettos — Side Profile" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Red Stiletto Set</span></div>
+      </div>
+
+      <div class="m-item" data-cat="french">
+        <img src="assets/images/nails/nail-art-12-pink-gold-pearl-almond-2.jpg"
+             alt="Pink almond nails with gold liquid swirl and pearl details"
+             data-caption="Pink Almond — Gold Swirl &amp; Pearls" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Gold Swirl &amp; Pearls</span></div>
+      </div>
+
+      <div class="m-item" data-cat="french">
+        <img src="assets/images/nails/nail-art-13-pink-gold-pearl-flat.jpg"
+             alt="Pink almond nails with white French tips and gold pearl art"
+             data-caption="Pink French &amp; Pearl — Flat Lay" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Pink French &amp; Pearl</span></div>
+      </div>
+
+      <div class="m-item" data-cat="art">
+        <img src="assets/images/nails/nail-art-14-red-bow-french-square.jpg"
+             alt="Pink square nails with red French tips and red bow nail art"
+             data-caption="Red Bow French Tips — Square Set" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Red Bow French Tips</span></div>
+      </div>
+
+      <div class="m-item" data-cat="art">
+        <img src="assets/images/nails/nail-art-15-red-bow-french-two-hands.jpg"
+             alt="Red bow and French tip nail art on both hands"
+             data-caption="Red Bow Set — Both Hands" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Red Bow Set</span></div>
+      </div>
+
+      <div class="m-item" data-cat="art">
+        <img src="assets/images/nails/nail-art-16-red-bow-coffin.jpg"
+             alt="Pink coffin nails with red French tips and butterfly bow art"
+             data-caption="Red Bow Coffin Set" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">Coffin Bow Art</span></div>
+      </div>
+
+      <div class="m-item" data-cat="pedicure">
+        <img src="assets/images/pedicures/pedicure-01-white-gel-toes.jpg"
+             alt="Clean white gel pedicure"
+             data-caption="White Gel Pedicure" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">White Gel Pedicure</span></div>
+      </div>
+
+      <div class="m-item" data-cat="pedicure">
+        <img src="assets/images/pedicures/pedicure-02-white-acrylic-toes.jpg"
+             alt="White acrylic pedicure — both feet"
+             data-caption="White Acrylic Pedicure" loading="lazy"/>
+        <div class="m-ov"><span class="m-cap">White Acrylic Pedicure</span></div>
+      </div>
+
+    </div><!-- /masonry -->
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     PRICE LIST
+══════════════════════════════════════════════════════════════ -->
+<section class="prices" id="prices" aria-labelledby="prices-h">
+  <div class="container">
+
+    <div class="sec-head rev">
+      <span class="label">Transparent Pricing</span>
+      <h2 class="section-title" id="prices-h" style="color:var(--cream)">Our Price Menu</h2>
+      <div class="orn" style="color:var(--gold)">
+        <div class="orn-line"></div><div class="orn-dot"></div><div class="orn-line r"></div>
+      </div>
+      <p class="subtitle" style="color:var(--blush);margin:0 auto">
+        Luxury nail services at honest, accessible prices. All prices in South African Rand.
+      </p>
+    </div>
+
+    <div class="price-menu">
+
+      <div class="p-card rev d1">
+        <div class="p-card-head">
+          <div class="p-card-ico">💅</div>
+          <div>
+            <div class="p-card-title">Manicure (Acrylic)</div>
+            <div class="p-card-sub">Nail Sets by Length</div>
+          </div>
+        </div>
+        <div class="p-items">
+          <div class="p-item"><span class="p-name">Short</span><span class="p-price">R200</span></div>
+          <div class="p-item"><span class="p-name">Medium</span><span class="p-price">R250</span></div>
+          <div class="p-item"><span class="p-name">Long</span><span class="p-price">R300</span></div>
+          <div class="p-item"><span class="p-name">Extra Long</span><span class="p-price">From R350</span></div>
+          <div class="p-item"><span class="p-name">Nail Art (per finger)</span><span class="p-price">R10</span></div>
+          <div class="p-item"><span class="p-name">Nail Charms</span><span class="p-price">R5</span></div>
+          <div class="p-item"><span class="p-name">3D Nail Designs</span><span class="p-price">R10</span></div>
+        </div>
+      </div>
+
+      <div class="p-card rev d2">
+        <div class="p-card-head">
+          <div class="p-card-ico">🦶</div>
+          <div>
+            <div class="p-card-title">Pedicure &amp; Gel Sets</div>
+            <div class="p-card-sub">Feet &amp; Hands</div>
+          </div>
+        </div>
+        <div class="p-items">
+          <div class="p-item"><span class="p-name">Gel (hands)</span><span class="p-price">R180</span></div>
+          <div class="p-item"><span class="p-name">Buff and Shine</span><span class="p-price">R150</span></div>
+          <div class="p-item"><span class="p-name">Buff and Shine with Art</span><span class="p-price">R180</span></div>
+          <div class="p-item"><span class="p-name">Gel Pedicure</span><span class="p-price">R150</span></div>
+          <div class="p-item"><span class="p-name">Acrylic Pedicure (Plain)</span><span class="p-price">R150</span></div>
+          <div class="p-item"><span class="p-name">Acrylic Pedicure (+Art)</span><span class="p-price">R200</span></div>
+        </div>
+      </div>
+
+      <div class="p-card rev d3">
+        <div class="p-card-head">
+          <div class="p-card-ico">✨</div>
+          <div>
+            <div class="p-card-title">Extras</div>
+            <div class="p-card-sub">Additional Services</div>
+          </div>
+        </div>
+        <div class="p-items">
+          <div class="p-item"><span class="p-name">Soakoff</span><span class="p-price">R70</span></div>
+          <div class="p-item"><span class="p-name">Foreign Soakoff</span><span class="p-price">R100</span></div>
+          <div class="p-item"><span class="p-name">Refill (my work)</span><span class="p-price">R160</span></div>
+          <div class="p-item"><span class="p-name">Refill (not my work)</span><span class="p-price">R180</span></div>
+          <div class="p-item"><span class="p-name">Nail Fix (per finger)</span><span class="p-price">R20</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="p-note rev">
+      <p>✦ &nbsp; Prices are subject to change. Contact us for a personalised quote on custom designs.
+      All bookings are confirmed directly by the artist.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     CONTACT / BOOKING
+══════════════════════════════════════════════════════════════ -->
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="container">
+
+    <div class="sec-head rev">
+      <span class="label">Get In Touch</span>
+      <h2 class="section-title" id="contact-h">Book an Appointment</h2>
+      <div class="orn"><div class="orn-line"></div><div class="orn-dot"></div><div class="orn-line r"></div></div>
+      <p class="subtitle">
+        Ready to treat yourself? Fill in the form and we'll be in touch to confirm your booking.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="cinfo rev-l">
+        <span class="label">Contact Details</span>
+        <h3 class="section-title" style="font-size:clamp(1.6rem,3vw,2.25rem)">
+          Let's Create Something Beautiful
+        </h3>
+        <p>Reach out through any of the channels below, or fill in the booking form and we will
+        confirm your appointment. Please note appointments are subject to availability.</p>
+
+        <div class="c-details">
+          <div class="c-det">
+            <div class="c-det-ico">📞</div>
+            <div>
+              <span class="c-det-label">Call or WhatsApp</span>
+              <a href="tel:+27706484810" class="c-det-val">0706 484 810</a>
+            </div>
+          </div>
+          <div class="c-det">
+            <div class="c-det-ico">📱</div>
+            <div>
+              <span class="c-det-label">Instagram</span>
+              <a href="https://www.instagram.com/Nailed_by_pretty" target="_blank" rel="noopener noreferrer" class="c-det-val">@Nailed_by_pretty</a>
+            </div>
+          </div>
+          <div class="c-det">
+            <div class="c-det-ico">🕐</div>
+            <div>
+              <span class="c-det-label">Booking</span>
+              <span class="c-det-val">By appointment only</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="c-btns">
+          <a href="https://wa.me/27706484810?text=Hello%20Timeless%20Beauty%20Lab!%20I%20would%20like%20to%20book%20an%20appointment.%20%F0%9F%92…"
+             target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+          </a>
+          <a href="tel:+27706484810" class="btn btn-primary">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i> Call 0706 484 810
+          </a>
+        </div>
+      </div>
+
+      <div class="rev-r">
+        <div class="form-wrap">
+          <h3 class="form-title">Appointment Enquiry</h3>
+          <p class="form-sub">Fill in your details — we'll confirm availability with you directly.</p>
+
+          <form id="bookingForm" novalidate>
+            <div class="form-grid">
+
+              <div class="f-group">
+                <label for="fname" class="f-label">Full Name *</label>
+                <input type="text" id="fname" name="name" class="f-input"
+                  placeholder="Your full name" required autocomplete="name"/>
+              </div>
+
+              <div class="f-group">
+                <label for="fphone" class="f-label">Contact Number *</label>
+                <input type="tel" id="fphone" name="phone" class="f-input"
+                  placeholder="e.g. 0712345678" required autocomplete="tel"/>
+              </div>
+
+              <div class="f-group full">
+                <label for="fservice" class="f-label">Service Required *</label>
+                <select id="fservice" name="service" class="f-select" required>
+                  <option value="" disabled selected>Select a service…</option>
+                  <option>Acrylic Manicure — Short (R200)</option>
+                  <option>Acrylic Manicure — Medium (R250)</option>
+                  <option>Acrylic Manicure — Long (R300)</option>
+                  <option>Acrylic Manicure — Extra Long (From R350)</option>
+                  <option>Gel Nails — Hands (R180)</option>
+                  <option>Buff and Shine (R150)</option>
+                  <option>Buff and Shine with Art (R180)</option>
+                  <option>Gel Pedicure (R150)</option>
+                  <option>Acrylic Pedicure — Plain (R150)</option>
+                  <option>Acrylic Pedicure — With Art (R200)</option>
+                  <option>Soakoff (R70)</option>
+                  <option>Foreign Soakoff (R100)</option>
+                  <option>Refill — My Work (R160)</option>
+                  <option>Refill — Not My Work (R180)</option>
+                  <option>Nail Fix per Finger (R20)</option>
+                  <option value="Other">Other / Not Sure — Describe in message</option>
+                </select>
+              </div>
+
+              <div class="f-group">
+                <label for="fdate" class="f-label">Preferred Date</label>
+                <input type="date" id="fdate" name="date" class="f-input"/>
+              </div>
+
+              <div class="f-group">
+                <label for="ftime" class="f-label">Preferred Time</label>
+                <input type="time" id="ftime" name="time" class="f-input"/>
+              </div>
+
+              <div class="f-group full">
+                <label for="fmsg" class="f-label">Additional Notes</label>
+                <textarea id="fmsg" name="message" class="f-area"
+                  placeholder="Describe your desired nail design, colour preferences, length, or any other details…"></textarea>
+              </div>
+
+              <button type="submit" class="f-submit">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                &nbsp;Send Appointment Enquiry
+              </button>
+
+              <p class="f-disc">
+                ⚠️ Submitting this form sends an enquiry only — your appointment is not confirmed
+                until you receive a direct response from Timeless Beauty Lab.
+              </p>
+
+            </div>
+          </form>
+
+          <div id="formOk" class="form-ok">
+            <div class="form-ok-ico">🌸</div>
+            <h3>Enquiry Sent!</h3>
+            <p>Your WhatsApp message has been prepared with your details — please send it to confirm.
+            We'll get back to you as soon as possible.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+
+    <div class="foot-grid">
+
+      <div>
+        <span class="foot-bname">Timeless Beauty Lab</span>
+        <span class="foot-btag">"Where Beauty Meets Elegance."</span>
+        <p class="foot-about">Professional nail artistry. Enhancing individuality through
+        creativity, quality and attention to detail — one client at a time.</p>
+        <div class="foot-soc">
+          <a href="https://www.instagram.com/Nailed_by_pretty" target="_blank" rel="noopener noreferrer"
+             class="soc-a" aria-label="Instagram @Nailed_by_pretty">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://wa.me/27706484810" target="_blank" rel="noopener noreferrer"
+             class="soc-a" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          </a>
+          <a href="tel:+27706484810" class="soc-a" aria-label="Call us">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="foot-col-h">Quick Links</h4>
+        <ul class="foot-links">
+          <li><a href="#home"     class="foot-a"><i class="fa-regular fa-chevron-right" style="font-size:.6rem"></i> Home</a></li>
+          <li><a href="#about"    class="foot-a"><i class="fa-regular fa-chevron-right" style="font-size:.6rem"></i> About</a></li>
+          <li><a href="#services" class="foot-a"><i class="fa-regular fa-chevron-right" style="font-size:.6rem"></i> Services</a></li>
+          <li><a href="#nails"    class="foot-a"><i class="fa-regular fa-chevron-right" style="font-size:.6rem"></i> Gallery</a></li>
+          <li><a href="#prices"   class="foot-a"><i class="fa-regular fa-chevron-right" style="font-size:.6rem"></i> Price List</a></li>
+          <li><a href="#contact"  class="foot-a"><i class="fa-regular fa-chevron-right" style="font-size:.6rem"></i> Book Now</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="foot-col-h">Services</h4>
+        <ul class="foot-links">
+          <li><a href="#services" class="foot-a"><i class="fa-regular fa-chevron-right" style="font-size:.6rem"></i> Acrylic Manicures</a></li>
+          <li><a href="#services" class="foot-a"><i class="fa-regular fa-chevron-right" style="font-size:.6rem"></i> Gel Nails</a></li>
+          <li><a href="#services" class="foot-a"><i class="fa-regular fa-chevron-right" style="font-size:.6rem"></i> Nail Art</a></li>
+          <li><a href="#services" class="foot-a"><i class="fa-regular fa-chevron-right" style="font-size:.6rem"></i> 3D Nail Designs</a></li>
+          <li><a href="#services" class="foot-a"><i class="fa-regular fa-chevron-right" style="font-size:.6rem"></i> Pedicures</a></li>
+          <li><a href="#services" class="foot-a"><i class="fa-regular fa-chevron-right" style="font-size:.6rem"></i> Refills &amp; Repairs</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="foot-col-h">Contact</h4>
+        <div class="foot-ci">
+          <span class="foot-ci-ico"><i class="fa-brands fa-instagram"></i></span>
+          <div class="foot-ci-txt">
+            <a href="https://www.instagram.com/Nailed_by_pretty" target="_blank" rel="noopener noreferrer">@Nailed_by_pretty</a>
+          </div>
+        </div>
+        <div class="foot-ci">
+          <span class="foot-ci-ico"><i class="fa-solid fa-phone"></i></span>
+          <div class="foot-ci-txt"><a href="tel:+27706484810">0706 484 810</a></div>
+        </div>
+        <div class="foot-ci">
+          <span class="foot-ci-ico"><i class="fa-brands fa-whatsapp"></i></span>
+          <div class="foot-ci-txt">
+            <a href="https://wa.me/27706484810" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+          </div>
+        </div>
+        <div class="foot-ci">
+          <span class="foot-ci-ico"><i class="fa-regular fa-clock"></i></span>
+          <div class="foot-ci-txt">By appointment only</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="foot-bot">
+      <p class="foot-copy">&copy; <span id="fyear">2026</span> Timeless Beauty Lab. All rights reserved.</p>
+      <div class="foot-bot-links">
+        <a href="#contact" class="foot-bot-a">Contact</a>
+        <a href="#prices"  class="foot-bot-a">Prices</a>
+        <a href="#nails"   class="foot-bot-a">Gallery</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     LIGHTBOX
+══════════════════════════════════════════════════════════════ -->
+<div id="lb" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="lb-inner">
+    <button id="lbClose" class="lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <button id="lbPrev"  class="lb-prev"  aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+    <button id="lbNext"  class="lb-next"  aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+    <img id="lbImg" src="" alt="" class="lb-img"/>
+    <p id="lbCap" class="lb-cap"></p>
+  </div>
+</div>
+
+<!-- WhatsApp floating button -->
+<a id="waFloat"
+   href="https://wa.me/27706484810?text=Hello%20Timeless%20Beauty%20Lab!%20I%20saw%20your%20website%20and%20would%20like%20to%20book%20an%20appointment.%20%F0%9F%92…"
+   target="_blank" rel="noopener noreferrer"
+   class="wa-float" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+</a>
+
+<script>
+  document.getElementById('fyear').textContent = new Date().getFullYear();
+  const dp = document.getElementById('fdate');
+  if(dp) dp.min = new Date().toISOString().split('T')[0];
+</script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
